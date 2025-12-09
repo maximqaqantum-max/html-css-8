@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Получите первое блюдо бесплатно!</title>
+    <link rel="stylesheet" href="style-horizontal.css">
+</head>
+<body>
+    <div class="container horizontal-layout">
+        <div class="image-section">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=800&h=600&fit=crop" alt="Счастливая женщина">
+        </div>
+        <div class="content-section">
+            <h1>Получите первое блюдо бесплатно!</h1>
+            <p>Здоровые, вкусные и удобные блюда ждут вас. Начните правильно питаться уже сегодня. Вы можете отменить или приостановить подписку в любое время. И первое блюдо за наш счёт!</p>
+            <form class="signup-form">
+                <div class="form-group">
+                    <label for="fullname">Полное имя</label>
+                    <input type="text" id="fullname" name="fullname" value="Иван Иванов" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Адрес электронной почты</label>
+                    <input type="email" id="email" name="email" value="me@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="source">Откуда вы узнали о нас?</label>
+                    <select id="source" name="source" required>
+                        <option value="">Пожалуйста, выберите один вариант</option>
+                        <option value="google">Поиск в Google</option>
+                        <option value="friend">От друзей</option>
+                        <option value="ad">Реклама</option>
+                        <option value="social">Социальные сети</option>
+                        <option value="other">Другое</option>
+                    </select>
+                </div>
+                <button type="submit" class="submit-btn">Зарегистрироваться</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
+
